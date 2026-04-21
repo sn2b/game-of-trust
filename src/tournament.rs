@@ -41,7 +41,7 @@ pub fn run_tournament() -> Result<(), Box<dyn std::error::Error>> {
     }
 
     let mut matches: Vec<MatchRecord> = Vec::new();
-    let mut rng = rand::thread_rng();
+    let mut rng = rand::rng();
 
     for i in 0..factories.len() {
         for j in i..factories.len() {

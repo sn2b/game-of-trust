@@ -8,7 +8,7 @@ pub struct Random {
 
 impl Random {
     pub fn new() -> Self {
-        Self { rng: rand::thread_rng() }
+        Self { rng: rand::rng() }
     }
 }
 
