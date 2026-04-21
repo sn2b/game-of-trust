@@ -45,7 +45,7 @@ pub fn run_tournament() -> Result<(), Box<dyn std::error::Error>> {
 
     for i in 0..factories.len() {
         for j in i..factories.len() {
-            let rounds = rng.gen_range(150..=250);
+            let rounds = rng.random_range(150..=250);
             let mut a = (factories[i].make)();
             let mut b = (factories[j].make)();
             let mut hist_a: Vec<Action> = Vec::new();

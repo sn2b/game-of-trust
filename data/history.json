@@ -1,0 +1,373 @@
+[
+  {
+    "timestamp": 1776772849,
+    "leaderboard": [
+      {
+        "name": "Analyst",
+        "total_normalized": 4998.829379362928,
+        "total_raw": 0.0
+      },
+      {
+        "name": "Copycat",
+        "total_normalized": 4749.071252663997,
+        "total_raw": 0.0
+      },
+      {
+        "name": "Detective",
+        "total_normalized": 4353.940425994644,
+        "total_raw": 0.0
+      },
+      {
+        "name": "Grudger",
+        "total_normalized": 4191.8570474545395,
+        "total_raw": 0.0
+      },
+      {
+        "name": "Copykitten",
+        "total_normalized": 4077.628581944371,
+        "total_raw": 0.0
+      },
+      {
+        "name": "Random",
+        "total_normalized": 3823.9871304710628,
+        "total_raw": 0.0
+      },
+      {
+        "name": "Cooperator",
+        "total_normalized": 3323.291296494569,
+        "total_raw": 0.0
+      },
+      {
+        "name": "Cheater",
+        "total_normalized": 3019.3842818727608,
+        "total_raw": 0.0
+      }
+    ],
+    "matches": [
+      {
+        "player_a": "Random",
+        "player_b": "Random",
+        "rounds": 189,
+        "a_raw": 403,
+        "b_raw": 413,
+        "a_normalized": 426.4550264550264,
+        "b_normalized": 437.037037037037
+      },
+      {
+        "player_a": "Random",
+        "player_b": "Copycat",
+        "rounds": 202,
+        "a_raw": 464,
+        "b_raw": 459,
+        "a_normalized": 459.4059405940594,
+        "b_normalized": 454.45544554455444
+      },
+      {
+        "player_a": "Random",
+        "player_b": "Grudger",
+        "rounds": 154,
+        "a_raw": 88,
+        "b_raw": 443,
+        "a_normalized": 114.28571428571429,
+        "b_normalized": 575.3246753246754
+      },
+      {
+        "player_a": "Random",
+        "player_b": "Cheater",
+        "rounds": 155,
+        "a_raw": 82,
+        "b_raw": 447,
+        "a_normalized": 105.80645161290323,
+        "b_normalized": 576.7741935483871
+      },
+      {
+        "player_a": "Random",
+        "player_b": "Cooperator",
+        "rounds": 245,
+        "a_raw": 977,
+        "b_raw": 372,
+        "a_normalized": 797.5510204081633,
+        "b_normalized": 303.6734693877551
+      },
+      {
+        "player_a": "Random",
+        "player_b": "Copykitten",
+        "rounds": 175,
+        "a_raw": 538,
+        "b_raw": 328,
+        "a_normalized": 614.8571428571429,
+        "b_normalized": 374.85714285714283
+      },
+      {
+        "player_a": "Random",
+        "player_b": "Detective",
+        "rounds": 245,
+        "a_raw": 549,
+        "b_raw": 549,
+        "a_normalized": 448.16326530612247,
+        "b_normalized": 448.16326530612247
+      },
+      {
+        "player_a": "Random",
+        "player_b": "Analyst",
+        "rounds": 235,
+        "a_raw": 494,
+        "b_raw": 489,
+        "a_normalized": 420.4255319148936,
+        "b_normalized": 416.17021276595744
+      },
+      {
+        "player_a": "Copycat",
+        "player_b": "Copycat",
+        "rounds": 181,
+        "a_raw": 543,
+        "b_raw": 543,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Copycat",
+        "player_b": "Grudger",
+        "rounds": 232,
+        "a_raw": 696,
+        "b_raw": 696,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Copycat",
+        "player_b": "Cheater",
+        "rounds": 234,
+        "a_raw": 233,
+        "b_raw": 238,
+        "a_normalized": 199.14529914529913,
+        "b_normalized": 203.4188034188034
+      },
+      {
+        "player_a": "Copycat",
+        "player_b": "Cooperator",
+        "rounds": 194,
+        "a_raw": 582,
+        "b_raw": 582,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Copycat",
+        "player_b": "Copykitten",
+        "rounds": 233,
+        "a_raw": 699,
+        "b_raw": 699,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Copycat",
+        "player_b": "Detective",
+        "rounds": 247,
+        "a_raw": 616,
+        "b_raw": 621,
+        "a_normalized": 498.78542510121457,
+        "b_normalized": 502.834008097166
+      },
+      {
+        "player_a": "Copycat",
+        "player_b": "Analyst",
+        "rounds": 181,
+        "a_raw": 540,
+        "b_raw": 540,
+        "a_normalized": 596.6850828729282,
+        "b_normalized": 596.6850828729282
+      },
+      {
+        "player_a": "Grudger",
+        "player_b": "Grudger",
+        "rounds": 177,
+        "a_raw": 531,
+        "b_raw": 531,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Grudger",
+        "player_b": "Cheater",
+        "rounds": 156,
+        "a_raw": 155,
+        "b_raw": 160,
+        "a_normalized": 198.71794871794873,
+        "b_normalized": 205.12820512820514
+      },
+      {
+        "player_a": "Grudger",
+        "player_b": "Cooperator",
+        "rounds": 230,
+        "a_raw": 690,
+        "b_raw": 690,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Grudger",
+        "player_b": "Copykitten",
+        "rounds": 186,
+        "a_raw": 558,
+        "b_raw": 558,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Grudger",
+        "player_b": "Detective",
+        "rounds": 218,
+        "a_raw": 225,
+        "b_raw": 225,
+        "a_normalized": 206.42201834862385,
+        "b_normalized": 206.42201834862385
+      },
+      {
+        "player_a": "Grudger",
+        "player_b": "Analyst",
+        "rounds": 158,
+        "a_raw": 167,
+        "b_raw": 162,
+        "a_normalized": 211.39240506329114,
+        "b_normalized": 205.0632911392405
+      },
+      {
+        "player_a": "Cheater",
+        "player_b": "Cheater",
+        "rounds": 198,
+        "a_raw": 198,
+        "b_raw": 198,
+        "a_normalized": 200.0,
+        "b_normalized": 200.0
+      },
+      {
+        "player_a": "Cheater",
+        "player_b": "Cooperator",
+        "rounds": 152,
+        "a_raw": 760,
+        "b_raw": 0,
+        "a_normalized": 1000.0,
+        "b_normalized": 0.0
+      },
+      {
+        "player_a": "Cheater",
+        "player_b": "Copykitten",
+        "rounds": 165,
+        "a_raw": 173,
+        "b_raw": 163,
+        "a_normalized": 209.6969696969697,
+        "b_normalized": 197.57575757575756
+      },
+      {
+        "player_a": "Cheater",
+        "player_b": "Detective",
+        "rounds": 196,
+        "a_raw": 208,
+        "b_raw": 193,
+        "a_normalized": 212.24489795918367,
+        "b_normalized": 196.9387755102041
+      },
+      {
+        "player_a": "Cheater",
+        "player_b": "Analyst",
+        "rounds": 198,
+        "a_raw": 210,
+        "b_raw": 195,
+        "a_normalized": 212.12121212121212,
+        "b_normalized": 196.96969696969697
+      },
+      {
+        "player_a": "Cooperator",
+        "player_b": "Cooperator",
+        "rounds": 179,
+        "a_raw": 537,
+        "b_raw": 537,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Cooperator",
+        "player_b": "Copykitten",
+        "rounds": 184,
+        "a_raw": 552,
+        "b_raw": 552,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Cooperator",
+        "player_b": "Detective",
+        "rounds": 154,
+        "a_raw": 9,
+        "b_raw": 764,
+        "a_normalized": 11.688311688311689,
+        "b_normalized": 992.2077922077922
+      },
+      {
+        "player_a": "Cooperator",
+        "player_b": "Analyst",
+        "rounds": 227,
+        "a_raw": 9,
+        "b_raw": 1129,
+        "a_normalized": 7.929515418502203,
+        "b_normalized": 994.7136563876652
+      },
+      {
+        "player_a": "Copykitten",
+        "player_b": "Copykitten",
+        "rounds": 156,
+        "a_raw": 468,
+        "b_raw": 468,
+        "a_normalized": 600.0,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Copykitten",
+        "player_b": "Detective",
+        "rounds": 228,
+        "a_raw": 231,
+        "b_raw": 246,
+        "a_normalized": 202.6315789473684,
+        "b_normalized": 215.78947368421052
+      },
+      {
+        "player_a": "Copykitten",
+        "player_b": "Analyst",
+        "rounds": 156,
+        "a_raw": 236,
+        "b_raw": 621,
+        "a_normalized": 302.56410256410254,
+        "b_normalized": 796.1538461538462
+      },
+      {
+        "player_a": "Detective",
+        "player_b": "Detective",
+        "rounds": 209,
+        "a_raw": 625,
+        "b_raw": 625,
+        "a_normalized": 598.0861244019138,
+        "b_normalized": 598.0861244019138
+      },
+      {
+        "player_a": "Detective",
+        "player_b": "Analyst",
+        "rounds": 218,
+        "a_raw": 649,
+        "b_raw": 654,
+        "a_normalized": 595.4128440366973,
+        "b_normalized": 600.0
+      },
+      {
+        "player_a": "Analyst",
+        "player_b": "Analyst",
+        "rounds": 231,
+        "a_raw": 689,
+        "b_raw": 689,
+        "a_normalized": 596.5367965367965,
+        "b_normalized": 596.5367965367965
+      }
+    ]
+  }
+]

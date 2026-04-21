@@ -16,7 +16,7 @@ impl Strategy for Random {
     fn name(&self) -> &'static str { "Random" }
 
     fn next_move(&mut self, _my_history: &[Action], _their_history: &[Action]) -> Action {
-        if self.rng.gen_bool(0.5) { Action::Cooperate } else { Action::Cheat }
+        if self.rng.random_bool(0.5) { Action::Cooperate } else { Action::Cheat }
     }
 
     fn reset(&mut self) {}
