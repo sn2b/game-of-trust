@@ -22,7 +22,7 @@ Cooperating will lead to both players earning three points each. When one of the
 | Cooperator | Always cooperates                                                                                                                   | @sn2b    |
 | Copykitten | Cooperates, unless the opponent cheats twice, then cheats the next round                                                            | @sn2b    |
 | Detective  | Starts with Cooperate, Cooperate, Cheat, Cooperate. Afterwards, if you ever retaliate plays like Copycat. Otherwise, always cheats. | @sn2b    |
-| Analyst    | Probes with C, D, D, C, C to fingerprint the opponent, then plays the optimal counter-strategy for each known type. Falls back to Tit-for-Tat against unknown opponents. | @sn2b    |
+| Analyst    | Probes with Cooperate, Cheat, Cheat, Cooperate, Cooperate to fingerprint the opponent, then plays the optimal counter-strategy for each known type. Falls back to Tit-for-Tat against unknown opponents. | @sn2b    |
 
 ## Project structure
 
