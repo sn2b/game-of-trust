@@ -22,4 +22,4 @@ target
 
 # Markdown files except ReadMe.md
 *.md
-!ReadMe.md
+!README.md

@@ -6,6 +6,7 @@ pub mod cheater;
 pub mod cooperator;
 pub mod copykitten;
 pub mod detective;
+pub mod analyst;
 
 pub use strategy::Strategy;
 
@@ -23,5 +24,6 @@ pub fn get_factories() -> Vec<StrategyFactory> {
         StrategyFactory { name: "Cooperator", make: cooperator::create },
         StrategyFactory { name: "Copykitten", make: copykitten::create },
         StrategyFactory { name: "Detective", make: detective::create },
+        StrategyFactory { name: "Analyst", make: analyst::create },
     ]
 }
